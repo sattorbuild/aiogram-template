@@ -1,0 +1,24 @@
+[project]
+name = "aiogramtemplate"
+version = "0.1.0"
+description = "Telegram bot template in aiogram"
+authors = [
+    {name = "Your Name",email = "you@example.com"}
+]
+requires-python = ">=3.15,<3.16"
+dependencies = [
+    "aiogram[i18n] (>=3.34.0,<4.0.0)",
+    "pydantic-settings (>=2.16.4,<3.0.0)",
+    "pydantic (>=2.14.4,<3.0.0)",
+    "tortoise-orm (>=1.2.0,<2.0.0)",
+    "asyncpg (>=0.32.0,<0.33.0)",
+    "redis (>=8.2.1,<9.0.0)",
+]
+
+[tool.poetry]
+package-mode = false
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
