@@ -1,0 +1,11 @@
+# English translations for AiogramTemplate.
+# Copyright (C) 2026 Sattorbek
+# This file is distributed under the same license as the AiogramTemplate project.
+# Sattorbek <sattor.build@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Hello, world"
+msgstr "Hello, world"
