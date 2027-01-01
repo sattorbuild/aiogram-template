@@ -9,3 +9,6 @@ msgstr ""
 
 msgid "Hello, world"
 msgstr "Hello, world"
+
+msgid "Please, choose an action"
+msgstr "Please, choose an action"
